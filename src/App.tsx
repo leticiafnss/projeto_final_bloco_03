@@ -1,13 +1,13 @@
 import Footer from "./components/footer/Footer"
 import Navbar from "./components/navbar/Navbar"
-import Home from "./pages/home/Home"
+import Router from "./routes/Router"
 
 function App() {
 
   return (
     <>
       <Navbar />
-      <Home />
+      <Router />
       <Footer />
     </>
   )
