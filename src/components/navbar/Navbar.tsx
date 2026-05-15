@@ -1,16 +1,30 @@
+import { Link } from "react-router-dom"
+
 function Navbar() {
+
     return (
-        <div className="w-full bg-cyan-900 text-white py-4">
-            <div className="container mx-auto flex justify-between text-lg px-8">
-                <div className="font-bold text-2xl">
+        <div className="w-full bg-cyan-900 text-white flex justify-center py-4">
+
+            <div className='container flex justify-between text-lg'>
+
+                <Link to='/' className="text-2xl font-bold">
                     Farmácia
-                </div>
+                </Link>
 
                 <div className='flex gap-4'>
-                    <div>Categorias</div>
-                    <div>Cadastrar categoria</div>
+
+                    <Link to='/categorias' className='hover:underline'>
+                        Categorias
+                    </Link>
+
+                    <Link to='/cadastrarcategoria' className='hover:underline'>
+                        Cadastrar Categoria
+                    </Link>
+
                 </div>
+
             </div>
+
         </div>
     )
 }
